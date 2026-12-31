@@ -1,61 +1,90 @@
-# 📐 Gridlinez 2.0 — Premiere Pro and After Effects Safe Zones & Custom Grid Plugin
+## Gridlinez v2.1.0
 
-**Gridlinez 2.0** is an Adobe CEP extension for **Adobe Premiere Pro** (2020+, macOS & Windows) and **After Effects** that places pixel-accurate social media safe zones (**Instagram Reels**, **YouTube Shorts**, **TikTok**) and customizable **Custom Grids & Broadcast Overlays** directly onto your active sequence as a transparent overlay track with just one click. ✨
+Preview how captions, profile details and action buttons
+will appear over your footage directly inside Adobe
+Premiere Pro and After Effects.
 
-<img width="375" height="634" alt="Bildschirmfoto 2026-11-12 um 22 56 00" src="https://github.com/user-attachments/assets/bf42442f-4af1-41b9-9c35-af638fe58c3d" />
-<img width="615" height="634" alt="Bildschirmfoto 2026-11-12 um 22 55 28" src="https://github.com/user-attachments/assets/35d2175b-ab4e-421e-a876-9dca9c43d51c" />
+Keep your titles, faces and logos visible across your
+favorite social media platforms.
+
+<img width="1280" height="640" alt="Gridlinez-Preview-EN" src="https://github.com/user-attachments/assets/96541baf-58c4-4ab5-8663-752581523dcf" />
 
 
+### ✨ Features
 
----
+- Instagram Reels, TikTok and YouTube Shorts overlays
+- Customizable profile pictures, usernames and captions
+- Adjustable likes, comments, reposts and shares
+- Smartphone crop simulation
+- Fully customizable grids, margins and gutters
+- Rule of Thirds, Action Safe and Title Safe guides
+- Adjustable colors, line thickness and opacity
+- Save and reuse custom presets
+- Automatic scaling to your sequence resolution
 
-## 🚀 Features
+### 🚀 Installation
 
-### 📱 1. Platform Safe Zones (`Platform` Tab)
-- **Instagram Reels (9:16)**, **YouTube Shorts (9:16)** & **TikTok (9:16)**
-- **🎛️ Fully customizable UI details in real time**:
-  - 🖼️ Upload your own **profile picture** (`CHANGE PHOTO`) or use the default `G` emblem
-  - ✅ **Verified badge** (`VERIFIED` toggle on/off)
-  - ✍️ Freely editable **Username** & **Caption**
-  - ❤️ **Engagement stats**: Likes, Comments, Reposts / Bookmarks / Remix & Shares
-  - 🎵 **Liked by** & **Other Likes**, plus **Audio / Sound title**
-- **➕ `Also include custom guide`**: Combines the selected platform overlay with your own custom grid at the same time (just like in the template).
-- **💾 Save Preset / Saved Presets**: Permanently save your own platform profiles.
+Download `Gridlinez-v2.1.0.zip` from the Assets section
+below and extract the entire archive.
 
-### 📏 2. Custom Grid & Professional Overlays (`Custom` Tab)
-- **🔢 Rows & Columns**: Any number of rows and columns (e.g., `3×3`, `4×4`, `12×12`)
-- **↔️ Margins (%)**: Percentage-based margins (locked uniformly via `🔒` or set individually for Top, Bottom, Left, Right)
-- **📐 Gutter (%)**: Percentage-based column and row spacing (double lines)
-- **🎬 Professional Overlays**:
-  - `Margin box`
-  - `Rule of thirds`
-  - `Center cross`
-  - `Action safe (90%)`
-  - `Title safe (80%)`
-  - `Diagonals`
-- **🎨 Appearance**:
-  - `Opacity (%)`
-  - `Line thickness` (automatically scales with sequence resolution, e.g., 1080×1920 or 2160×3840)
-  - `Guide color` (Free color picker + Hex input + 8 quick-select color swatches)
-- **📂 My Presets**: Save, load, and delete your own grid layouts.
+Close Premiere Pro and After Effects before installation.
 
-### ⚡ 3. 1-Click Timeline Integration
-- **✅ `Apply`**: Renders the overlay in the exact resolution of your active Premiere Pro sequence as a transparent PNG, places it in the `Gridlinez Guides` project bin, and automatically puts it across the entire sequence duration on the topmost video track (`V2`/`V3`).
-- **🔄 `Replace existing guide on apply`**: Automatically replaces the existing guide overlay on the timeline when making changes.
-- **🗑️ `Remove`**: Cleanly removes the guide overlay from the active sequence with a single click.
+#### 🍎 macOS
 
----
+1. Move the `com.gridlinez.panel` folder to a
+   permanent location.
+2. Open Terminal.
+3. Type `bash` followed by a space.
+4. Drag `install-mac.sh` into the Terminal window.
+5. Press Return.
 
-## 🛠️ Installation
+Do not move or delete the installation folder afterward,
+as the installer creates a symbolic link to it.
 
-### 🍎 macOS
-```bash
-chmod +x install.sh
-./install.sh
-```
+#### 🪟 Windows
 
-### 🪟 Windows
-Double-click `install.bat`.
+1. Open the extracted `com.gridlinez.panel` folder.
+2. Double-click `install-windows.bat`.
+3. Wait for the installation to complete.
 
-Afterwards, restart **Premiere Pro** and open it via:
-**Window (Fenster) → Extensions (Erweiterungen) → Gridlinez** 🎉
+> [!NOTE]
+> Both installers enable Adobe CEP PlayerDebugMode.
+> This also allows other unsigned CEP extensions to load.
+
+### 🎬 Getting Started
+
+1. Launch Premiere Pro or After Effects.
+2. Navigate to Window → Extensions → Gridlinez.
+3. Select a social media platform or create a custom grid.
+4. Customize your settings.
+5. Click Apply guide.
+
+Use Remove to clear the guide at any time.
+
+> [!IMPORTANT]
+> In Premiere Pro, hide the guide track or remove the
+> guide before exporting your final video.
+>
+> In After Effects, guides are automatically created as
+> guide layers and excluded from renders by default.
+
+### 🔧 What's New in v2.1.0
+
+- Completely redesigned user interface
+- New interactive preview
+- Improved layout for smaller panels
+- Protection against overwriting existing timeline clips
+- Improved guide layer detection
+- Updated macOS and Windows installers
+- Preserved Instagram Reels layout from v2.0
+
+### 📋 Requirements
+
+- Adobe Premiere Pro or Adobe After Effects with CEP support
+- macOS or Windows
+
+### Disclaimer
+
+Social media overlays are visual approximations.
+Actual interface layouts may vary depending on the
+device, app version and platform updates.
